@@ -73,9 +73,10 @@ What devpacks are and how they work.
 devpacks
 :::
 
+
 ## OpenJDK OpenSSL FIPS
 
-Running Java applications with FIPS-compliance requirements on Ubuntu Pro using the OpenJDK OpenSSL FIPS packages.
+Running FIPS-compliant Java applications on Ubuntu Pro using the OpenJDK OpenSSL FIPS packages.
 
 :::{toctree}
 :maxdepth: 1
